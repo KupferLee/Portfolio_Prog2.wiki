@@ -7,3 +7,5 @@ Das Tileset habe ich für den Zweck des Portfolios selbst erstellt. Es gibt zur 
 
 ![Infografik](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/graphics/infografik.png)
 
+Das Spielfeld sieht aktuell so aus:
+![Screenshot](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/graphics/screenshot_gameplay.png)
