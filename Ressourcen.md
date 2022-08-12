@@ -19,6 +19,7 @@ Das Spielfeld sieht aktuell so aus:
 ## Graphical User Interface
 Das Inventar sieht so aus:
 Innerhalb der Info-Box werden Item-Attribute wie Name, Weight, Value und Desciption sowie der entsprechende Slot angezeigt.
+
 ![Inventar Showcase Gif](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase.gif) ![Info Showcase](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase_infos.gif)
 
  ![Backpack](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/backpack-Sheet_scaled.png) 
