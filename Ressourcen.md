@@ -12,14 +12,28 @@ Das Tileset habe ich für den Zweck des Portfolios selbst erstellt. Es gibt zur 
 
 ![Infografik](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/infografik.png)
 
-## Screenshots
-Das Spielfeld sieht aktuell so aus:
-![Screenshot](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/screenshot_gameplay.png) 
-
 ## Graphical User Interface
-Das Inventar sieht so aus:
+Alle GUI Elemente können durch drücken eines Knopfes entfernt werden, um die Map deutlicher sehen zu können.
+
+Die Slots des Inventars sind von 0 bis 12 numeriert, mit 3 zusätzlichen Equipment-Slots für Waffen, Ringe und X.
+
+![Inventar Showcase Gif](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase.gif)
+
 Innerhalb der Info-Box werden Item-Attribute wie Name, Weight, Value und Desciption sowie der entsprechende Slot angezeigt.
 
-![Inventar Showcase Gif](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase.gif) ![Info Showcase](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase_infos.gif)
+![Info Showcase](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase_infos.gif)
 
- ![Backpack](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/backpack-Sheet_scaled.png) 
+Unten links in der Ecke befindet sich ein kleiner Rucksack, der geöffnet oder geschlossen angezeigt wird, je nach dem ob das Inventar gerade geöffnet oder geschlossen ist.
+
+![Backpack](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/backpack-Sheet_scaled.png)
+
+## Screenshots
+### Gameplay
+Aktueller Screenshot des Spielfelds:
+![Screenshot Gameplay](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/screenshot_gameplay.png)
+
+### Graphical User Interface
+Aktuelle Screenshots des Inventars:
+
+![Screenshot GUI Inventar 1](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/screenshot_inventory_1.png)
+![Screenshot GUI Inventar 2](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/screenshot_inventory_2.png)
