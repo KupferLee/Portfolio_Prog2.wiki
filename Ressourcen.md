@@ -5,8 +5,10 @@ Raylibstarter Minimal von Christoph als Grundlage des Projekts, zur Nutzung von 
 
 # Interne Ressourcen
 ## Tileset
-Das Tileset habe ich für den Zweck des Portfolios selbst erstellt. Es gibt zur Zeit neben dem Weg und dem Wasser 4 Arten von Items: Kisten, Dolche, Tränke und kleine Goldstapel.
+Das Tileset habe ich für den Zweck des Portfolios selbst erstellt. Es gibt zur Zeit neben dem Weg und dem Wasser 6 Arten von Items: Dolche, Kisten, Tränke, goldene Äpfel, Kristalle und Ringe.
 ![Tileset Scaled](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/tileset_scaled.png)
+
+Spieler-Charakter:
 
 ![Player](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/player_scaled.png)
 
