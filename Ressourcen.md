@@ -14,7 +14,7 @@ Das Tileset habe ich für den Zweck des Portfolios selbst erstellt. Es gibt zur 
 
 ## Screenshots
 Das Spielfeld sieht aktuell so aus:
-![Screenshot](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/screenshot_gameplay.png)
+![Screenshot](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/screenshot_gameplay.png) ![Info Showcase](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase_infos.gif)
 
 ## Graphical User Interface
 Das Inventar sieht so aus:
