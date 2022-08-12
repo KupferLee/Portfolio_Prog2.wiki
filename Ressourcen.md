@@ -23,7 +23,7 @@ Innerhalb der Info-Box werden Item-Attribute wie Name, Weight, Value und Descipt
 
 ![Info Showcase](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase_infos.gif)
 
-Unten links in der Ecke befindet sich ein kleiner Rucksack, der geöffnet oder geschlossen angezeigt wird, je nach dem ob das Inventar gerade geöffnet oder geschlossen ist.
+Unten links in der Ecke befindet sich ein kleiner Rucksack, der geöffnet oder geschlossen angezeigt wird, je nach dem ob das Inventar gerade geöffnet oder geschlossen ist. (Dies wird in inventory->draw() automatisch durch die bool isOpen() abgefragt und genutzt.)
 
 ![Backpack](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/backpack-Sheet_scaled.png)
 
