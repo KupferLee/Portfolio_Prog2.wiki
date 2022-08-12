@@ -14,8 +14,8 @@ Das Tileset habe ich für den Zweck des Portfolios selbst erstellt. Es gibt zur 
 
 ## Screenshots
 Das Spielfeld sieht aktuell so aus:
-![Screenshot](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/screenshot_gameplay.png) ![Info Showcase](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase_infos.gif)
+![Screenshot](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/screenshot_gameplay.png) 
 
 ## Graphical User Interface
 Das Inventar sieht so aus:
-![Inventar Showcase Gif](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase.gif) ![Backpack](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/backpack-Sheet_scaled.png)
+![Inventar Showcase Gif](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase.gif) ![Backpack](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/backpack-Sheet_scaled.png) ![Info Showcase](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase_infos.gif)
