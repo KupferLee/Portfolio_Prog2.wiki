@@ -17,7 +17,7 @@ Spieler-Charakter:
 ## Graphical User Interface
 Alle GUI Elemente können durch drücken eines Knopfes entfernt werden, um die Map deutlicher sehen zu können.
 
-Die Slots des Inventars sind von 0 bis 12 numeriert, mit 3 zusätzlichen Equipment-Slots für Waffen, Ringe und X.
+Die Slots des Inventars sind von 0 bis 9 numeriert, mit 3 zusätzlichen Equipment-Slots für Waffen, Ringe und Rüstung.
 
 ![Inventar Showcase Gif](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase.gif)
 
@@ -25,9 +25,9 @@ Innerhalb der Info-Box werden Item-Attribute wie Name, Weight, Value und Descipt
 
 ![Info Showcase](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase_infos.gif)
 
-Unten links in der Ecke befindet sich ein kleiner Rucksack, der geöffnet oder geschlossen angezeigt wird, je nach dem ob das Inventar gerade geöffnet oder geschlossen ist. (Dies wird in inventory->draw() automatisch durch die bool isOpen() abgefragt und genutzt.)
+Unten links in der Ecke befindet sich ein kleiner Rucksack, der geöffnet oder geschlossen angezeigt wird, je nach dem ob das Inventar gerade geöffnet oder geschlossen ist. (Dies wird in inventory->draw() automatisch durch die bool isOpen() und DrawTexturePro() abgefragt und genutzt.)
 
-![Backpack](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/backpack-Sheet_scaled.png)
+![Backpack](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/backpack_animation.gif)
 
 ## Screenshots
 ### Gameplay
