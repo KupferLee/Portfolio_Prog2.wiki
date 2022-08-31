@@ -2,6 +2,7 @@
 # Graphical User Interface
 Alle GUI Elemente können durch drücken eines Knopfes entfernt werden, um die Map deutlicher sehen zu können.
 
+## Inventar
 Die Slots des Inventars sind von 0 bis 9 numeriert, mit 3 zusätzlichen Equipment-Slots für Waffen, Ringe und Rüstung.
 
 ![Inventar Showcase Gif](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase.gif)
