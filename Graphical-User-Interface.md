@@ -1,6 +1,6 @@
 
 # Inventar
-Die Slots des Inventars sind von 0 bis 9 numeriert, mit 3 zusätzlichen Equipment-Slots für Waffen, Ringe und Rüstung.
+Die Slots des Inventars sind von 0 bis 9 numeriert, mit 3 zusätzlichen Equipment-Slots für Waffen, Ringe und Rüstung. Rechts dieser drei besonderen Slots ist außerdem immer die aktuelle "Strength" des Charakters zu sehen (wie viel kann der Spieler maximal tragen) sowie die aktuelle "Weight" (wie viel alle Items im Inventar gerade gemeinsam wiegen).
 
 ![Inventar Showcase Gif](https://github.com/KupferLee/Portfolio_Prog2/blob/main/assets/wiki/inventory_showcase.gif)
 
